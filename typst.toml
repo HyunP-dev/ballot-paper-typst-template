@@ -1,0 +1,7 @@
+[package]
+name = "ballot-paper"
+version = "0.1.0"
+entrypoint = "src/lib.typ"
+authors = ["Hyun Park"]
+license = "MIT"
+description = "Ballot paper template"
